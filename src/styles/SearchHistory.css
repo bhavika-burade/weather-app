@@ -1,0 +1,17 @@
+.history {
+
+    margin-top: 20px;
+}
+
+.history span {
+
+    display: inline-block;
+
+    background: #334155;
+
+    padding: 10px 15px;
+
+    border-radius: 20px;
+
+    margin: 5px;
+}
