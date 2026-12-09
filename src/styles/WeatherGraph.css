@@ -1,0 +1,92 @@
+.weather-graph {
+    width: 100%;
+    max-width: 850px;
+    margin: 35px auto 20px;
+    padding: 25px 30px;
+
+    color: #ffffff;
+
+    background: linear-gradient(145deg,
+            rgba(255, 255, 255, 0.20),
+            rgba(255, 255, 255, 0.07));
+
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 28px;
+
+    box-shadow: 0 12px 35px rgba(0, 30, 70, 0.18);
+}
+
+.graph-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.graph-header h2 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.graph-header p {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.graph-header span {
+    font-size: 20px;
+    font-weight: 600;
+    padding: 8px 15px;
+
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+}
+
+.graph-wrapper {
+    width: 100%;
+    overflow: hidden;
+}
+
+.temperature-chart {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+}
+
+.graph-days {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 4%;
+    margin-top: 5px;
+}
+
+.graph-days span {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.85);
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .weather-graph {
+        padding: 20px 15px;
+        border-radius: 22px;
+    }
+
+    .graph-header h2 {
+        font-size: 19px;
+    }
+
+    .graph-header p {
+        font-size: 11px;
+    }
+
+    .graph-days span {
+        font-size: 11px;
+    }
+}

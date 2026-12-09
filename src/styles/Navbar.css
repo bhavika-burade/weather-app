@@ -1,10 +1,134 @@
+/* NAVBAR */
+
 .navbar {
+    width: 100%;
+    min-height: 85px;
 
-    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 
-    font-size: 25px;
+    padding: 15px 28px;
 
-    font-weight: bold;
+    background: rgba(255, 255, 255, 0.14);
 
-    text-align: center;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 22px;
+
+    box-shadow:
+        0 8px 30px rgba(0, 0, 0, 0.15),
+        inset 0 1px 1px rgba(255, 255, 255, 0.15);
+}
+
+/* BRAND */
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+/* LOGO */
+
+.navbar-logo {
+    width: 52px;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(255, 255, 255, 0.18);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 16px;
+}
+
+.navbar-logo span {
+    font-size: 30px;
+}
+
+/* NAVBAR TEXT */
+
+.navbar-text h2 {
+    color: #ffffff;
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.navbar-text p {
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+/* LIVE STATUS */
+
+.navbar-status {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    padding: 10px 17px;
+
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+
+    border-radius: 30px;
+
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.status-dot {
+    width: 9px;
+    height: 9px;
+
+    background: #42f59b;
+    border-radius: 50%;
+
+    box-shadow: 0 0 10px #42f59b;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        min-height: 72px;
+        padding: 12px 14px;
+    }
+
+    .navbar-logo {
+        width: 43px;
+        height: 43px;
+    }
+
+    .navbar-logo span {
+        font-size: 25px;
+    }
+
+    .navbar-text h2 {
+        font-size: 17px;
+    }
+
+    .navbar-text p {
+        font-size: 10px;
+    }
+
+    .navbar-status {
+        padding: 8px 10px;
+        font-size: 10px;
+        gap: 6px;
+    }
+
+    .status-dot {
+        width: 7px;
+        height: 7px;
+    }
 }
